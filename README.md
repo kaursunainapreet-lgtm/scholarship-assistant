@@ -9,8 +9,7 @@ markdown# 🎓 Indian Scholarship Assistant
 
 > An AI-powered scholarship assistant for Indian students — upload your documents, ask eligibility questions, and get accurate answers with source citations and hallucination detection.
 
-🔗 **Live Demo:** [Click here to try it](scholarship-assistant-t7misc9igiesiodnbvopl9.streamlit.app)
-
+🔗 **Live Demo:** [Click here to try it](https://scholarship-assistant-t7misc9igiesiodnbvopl9.streamlit.app/)
 ---
 
 ## 📌 Problem Statement
